@@ -1,0 +1,15 @@
+Have you considered the fact that how many times your photographer, family, and friends will be shouting "smile" on your wedding day? Indeed it is only natural to want to ensure that your pearly whites look their absolute best. You must ensure the aesthetics of your teeth before your wedding day and also ensure that they are not chipped, cracked, discolored, or stained. Thankfully, you have the [best teeth whitening Mississauga](https://seherstudio.com/teeth-whitening/) to your rescue. 
+
+[Teeth whitening services Mississauga](https://seherstudio.com/teeth-whitening/) by Seher Studio Inc. are professional and ensure a near-perfect smile ahead of the big day. Every bride needs beautiful white teeth, to compliment her hair and makeup, for those perfect photos. Seher Studio offers Teeth Whitening Services Mississauga for brides and clients. They can help you achieve whiter teeth up to 6-12 shades lighter. Professionals at Seher Studio Inc. use a non-invasive dental procedure approved by the FDA and Health Canada that delivers immediate results.
+
+A spokesperson at Seher Studio Inc. says, “Our cosmetic teeth whitening system has been proven to have no long-term negative effects on the enamel, dentine of teeth, the gums, or sensitivity.”
+
+Experts at Seher Studio Inc. make use of professional dental-grade whitening agents to remove surface stains that come from eating, drinking, and smoking. The teeth whitening technology does not produce heat but produces a blue/red light that triggers the whitening agents to enter the tooth enamel and help lift the stains. Furthermore, the whitening gel is specially formulated to improve the aesthetic of the tooth. Seher Studio Inc. makes use of approved professional dental-grade gel and top-grade equipment.
+
+Just with 1 session which is about 1 hour long you get the best teeth whitening results. There is no pain, no mess, and no sensitivity with quick and immediate results. 
+
+Founder and owner of Seher Studio Inc., Seher Sultan is a Certified Makeup Artist, Hairstylist, Beauty Educator, and Licenced Medical Aesthetician. Seher made her debut in creating glamorous, flawless, glass-skin bridal looks as well as her influential persona. She is a Certified Makeup Artist, Hairstylist, Beauty Educator, and Licenced Medical Aesthetician. With many well-known clients, celebrities, features, awards, appearances, and publications under her sleeves, she has become one of the most sought-after global artists locally & internationally. 
+
+About Seher Studio Inc.:
+
+Founded by Seher Sultan a Certified Makeup Artist, Hairstylist, Beauty Educator, and Licenced Medical Aesthetician, Seher Studio Inc. was established in 2000. At Seher Studio you can avail services including OXYGENEO Facial, [Bridal Hair & Makeup](https://seherstudio.com/), Laser Hair Removal, Signature Facials, and Teeth Whitening.
